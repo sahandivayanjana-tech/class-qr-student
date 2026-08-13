@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student QR Scanner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/html5-qrcode" defer></script>
+    <script src="js/scanner.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Student Attendance Scanner</h1>
+            <p>පැමිණීම සටහන් කිරීමට ඔබගේ QR කේතය Scan කරන්න</p>
+        </header>
+        <main>
+            <div id="reader-container">
+                <div id="reader"></div>
+            </div>
+            <div id="result-container" class="hidden">
+                <h2 id="result-message"></h2>
+                <div id="student-info"></div>
+                <div style="display: flex; gap: 10px; margin-top: 20px;">
+                    <button id="mark-paid-btn" class="btn success" style="flex:1;">අද ගෙවීම කළා (Paid Today)</button>
+                    <button id="scan-again-btn" class="btn outline" style="flex:1;">නැවත Scan කරන්න</button>
+                </div>
+            </div>
+        </main>
+        <nav class="bottom-nav">
+            <a href="index.html" class="active">ස්කෑනරය (Scanner)</a>
+            <a href="records.html">වාර්තා (Records)</a>
+            <a href="post-manager.html">නිවේදන (Posts)</a>
+            <a href="admin.html">පරිපාලක (Admin)</a>
+        </nav>
+    </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/post-manager.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📢 නිවේදන (Notifications)</h1>
+            <p>සිසුන් සඳහා නවතම තොරතුරු</p>
+        </header>
+        <main>
+            <div class="admin-only section" style="margin-bottom: 30px;">
+                <h2>නව නිවේදනයක් එක් කරන්න</h2>
+                <div class="form-card">
+                    <div class="form-group">
+                        <label for="post-title">මාතෘකාව (Title):</label>
+                        <input type="text" id="post-title" placeholder="මාතෘකාව">
+                    </div>
+                    <div class="form-group">
+                        <label for="post-content">සටහන (Content):</label>
+                        <textarea id="post-content" rows="4" placeholder="ඔබගේ පණිවිඩය මෙහි ලියන්න"></textarea>
+                    </div>
+                    <button id="add-post-btn" class="btn primary">පළ කරන්න (Publish)</button>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>නවතම නිවේදන</h2>
+                <div id="posts-container">
+                    <!-- Posts will be generated here -->
+                </div>
+            </div>
+        </main>
+        <nav class="bottom-nav">
+            <a href="index.html">ස්කෑනරය (Scanner)</a>
+            <a href="records.html">වාර්තා (Records)</a>
+            <a href="post-manager.html" class="active">නිවේදන (Posts)</a>
+            <a href="admin.html">පරිපාලක (Admin)</a>
+        </nav>
+    </div>
+</body>
+</html>

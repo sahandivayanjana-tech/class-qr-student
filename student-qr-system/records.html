@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/records.js" defer></script>
+</head>
+<body>
+    <div class="container container-wide">
+        <header>
+            <h1>📊 ශිෂ්‍ය වාර්තා (Student Records)</h1>
+            <p>පැමිණීම සහ ගාස්තු විස්තර</p>
+        </header>
+
+        <main>
+            <!-- Summary Cards -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <h3>අද පැමිණීම</h3>
+                    <p id="today-attendance-count" class="stat-value text-primary">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>මාසික ආදායම</h3>
+                    <p id="monthly-revenue" class="stat-value text-success">Rs. 0</p>
+                </div>
+            </div>
+
+            <!-- Student Search -->
+            <div class="section">
+                <div class="search-box" style="display: flex; gap: 10px; align-items: center;">
+                    <input type="text" id="search-input" placeholder="ශිෂ්‍ය අංකය හෝ නම සොයන්න..." style="flex: 1;">
+                    <button id="filter-unpaid-btn" class="btn outline" style="margin-top: 0; width: auto; padding: 12px 20px;">ගෙවා නැති අය පමණක් පෙන්වන්න</button>
+                </div>
+            </div>
+
+            <!-- Detailed Records Table -->
+            <div class="section" style="overflow-x: auto;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>ශිෂ්‍ය අංකය</th>
+                            <th>නම</th>
+                            <th>අද පැමිණි වේලාව</th>
+                            <th>මෙම මාසයේ දින ගණන</th>
+                            <th>මාසික ගාස්තු තත්වය</th>
+                            <th>ක්‍රියාමාර්ග</th>
+                        </tr>
+                    </thead>
+                    <tbody id="records-tbody">
+                        <!-- Rows will be added here via JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Payment Modal (Hidden by default) -->
+            <div id="payment-modal" class="modal hidden">
+                <div class="modal-content">
+                    <h2 style="margin-bottom: 15px;">ගාස්තු ගෙවීම සටහන් කරන්න</h2>
+                    <p id="payment-student-info" style="margin-bottom: 15px; font-weight: 500;"></p>
+                    
+                    <div class="form-group">
+                        <label>මාසය:</label>
+                        <select id="payment-month" class="form-control">
+                            <option value="1">ජනවාරි</option>
+                            <option value="2">පෙබරවාරි</option>
+                            <option value="3">මාර්තු</option>
+                            <option value="4">අප්‍රේල්</option>
+                            <option value="5">මැයි</option>
+                            <option value="6">ජූනි</option>
+                            <option value="7">ජූලි</option>
+                            <option value="8">අගෝස්තු</option>
+                            <option value="9">සැප්තැම්බර්</option>
+                            <option value="10">ඔක්තෝබර්</option>
+                            <option value="11">නොවැම්බර්</option>
+                            <option value="12">දෙසැම්බර්</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>මුදල (Rs):</label>
+                        <input type="number" id="payment-amount" placeholder="උදා: 1500" value="1500">
+                    </div>
+
+                    <div style="display: flex; gap: 10px; margin-top: 20px;">
+                        <button id="save-payment-btn" class="btn success" style="flex:1;">ගෙවීම සටහන් කරන්න</button>
+                        <button id="close-modal-btn" class="btn outline" style="flex:1;">අවලංගු කරන්න</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <nav class="bottom-nav">
+            <a href="index.html">ස්කෑනරය (Scanner)</a>
+            <a href="records.html" class="active">වාර්තා (Records)</a>
+            <a href="post-manager.html">නිවේදන (Posts)</a>
+            <a href="admin.html">පරිපාලක (Admin)</a>
+        </nav>
+    </div>
+</body>
+</html>

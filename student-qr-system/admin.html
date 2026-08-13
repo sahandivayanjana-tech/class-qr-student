@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Generate QR</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+    <script src="js/generator.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚙️ Admin QR Generator</h1>
+            <p>නව සිසුන් සඳහා QR කේත සකසන්න</p>
+        </header>
+        <main>
+            <div class="form-card">
+                <div class="form-group">
+                    <label for="student-id">ශිෂ්‍ය අංකය (Student ID):</label>
+                    <input type="text" id="student-id" placeholder="උදා: STU-001" required>
+                </div>
+                <div class="form-group">
+                    <label for="student-name">ශිෂ්‍යයාගේ නම (Name):</label>
+                    <input type="text" id="student-name" placeholder="නම ඇතුලත් කරන්න" required>
+                </div>
+                <button id="generate-btn" class="btn primary">QR කේතය සාදන්න</button>
+            </div>
+            
+            <div id="qr-result-card" class="card hidden">
+                <h3>සාදන ලද QR කේතය:</h3>
+                <div id="qrcode"></div>
+                <p id="qr-student-info"></p>
+                <button id="download-btn" class="btn outline">බාගත කරන්න (Download)</button>
+            </div>
+        </main>
+        <nav class="bottom-nav">
+            <a href="index.html">ස්කෑනරය (Scanner)</a>
+            <a href="records.html">වාර්තා (Records)</a>
+            <a href="post-manager.html">නිවේදන (Posts)</a>
+            <a href="admin.html" class="active">පරිපාලක (Admin)</a>
+        </nav>
+    </div>
+</body>
+</html>
